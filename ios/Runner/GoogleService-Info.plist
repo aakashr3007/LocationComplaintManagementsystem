@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>891312972289-fckt9ersatf46q2irp4audi2r9k27jgb.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.891312972289-fckt9ersatf46q2irp4audi2r9k27jgb</string>
+	<key>API_KEY</key>
+	<string>AIzaSyCKzh_plfhVInN33FmpYXIEtyg8ku_23_I</string>
+	<key>GCM_SENDER_ID</key>
+	<string>891312972289</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.example.demo</string>
+	<key>PROJECT_ID</key>
+	<string>miniproject-2ecba</string>
+	<key>STORAGE_BUCKET</key>
+	<string>miniproject-2ecba.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:891312972289:ios:dd190da743ad3cfa4b1600</string>
+	<key>DATABASE_URL</key>
+	<string>https://miniproject-2ecba-default-rtdb.firebaseio.com</string>
+</dict>
+</plist>
